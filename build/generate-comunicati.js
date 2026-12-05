@@ -115,10 +115,7 @@ function renderPage(item, slug) {
   }
   header a { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--white); }
   .emblem {
-    width: 38px; height: 38px; border-radius: 50%;
-    background: linear-gradient(135deg, var(--gold) 0%, var(--gold-light) 100%);
-    display: flex; align-items: center; justify-content: center;
-    font-family: 'Cormorant Garamond', serif; font-weight: 700; color: var(--navy); font-size: 16px;
+    width: 44px; height: 44px; object-fit: contain; display: block; flex-shrink: 0;
   }
   header .site-name { font-family: 'Cormorant Garamond', serif; font-size: 17px; letter-spacing: .04em; }
   main { max-width: 760px; margin: 0 auto; padding: 60px 24px 80px; }
@@ -156,7 +153,7 @@ function renderPage(item, slug) {
 <body>
 <header>
   <a href="/">
-    <span class="emblem">CT</span>
+    <img class="emblem" src="/logo-ctsm.png" alt="Logo Comunità e Territorio San Marino - Gruppo Civico">
     <span class="site-name">${SITE_NAME}</span>
   </a>
 </header>

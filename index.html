@@ -82,14 +82,9 @@
     text-decoration: none;
   }
   .nav-emblem {
-    width: 42px; height: 42px;
-    background: linear-gradient(135deg, var(--gold) 0%, var(--gold-light) 100%);
-    border-radius: 50%;
-    display: flex; align-items: center; justify-content: center;
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 18px; font-weight: 700; color: var(--navy);
+    width: 50px; height: 50px;
+    object-fit: contain; display: block;
     flex-shrink: 0;
-    box-shadow: 0 0 0 2px rgba(201,168,76,.3);
   }
   .nav-wordmark { line-height: 1; }
   .nav-wordmark .cts { font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 700; color: var(--gold); letter-spacing: .06em; }
@@ -778,7 +773,7 @@
 <!-- NAVBAR -->
 <nav id="navbar">
   <a href="#hero" class="nav-logo">
-    <div class="nav-emblem">CT</div>
+    <img class="nav-emblem" src="/logo-ctsm.png" alt="Logo Comunità e Territorio San Marino - Gruppo Civico">
     <div class="nav-wordmark">
       <span class="cts">CT San Marino</span>
       <span class="full">Comunità e Territorio</span>
